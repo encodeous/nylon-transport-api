@@ -1,0 +1,20 @@
+[package]
+name = "nylon-transport-api"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "Apache-2.0"
+description = "Interface for the transport protocols of nylon"
+repository = "https://github.com/encodeous/nylon-transport-api"
+publish = false
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[features]
+# Tests for implementations. Use only as a dev-dependency.
+conformance = []
+
+[[test]]
+name = "toy"
+required-features = ["conformance"]
